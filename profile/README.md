@@ -77,6 +77,8 @@ private beta · no public repo yet
 </tr>
 </table>
 
+**Self-hosted agent apps:** four public GoC repos opened 2026-11-28 to 2026-11-29 — [datum](https://github.com/Lipford-Dutch/datum), [Cairn](https://github.com/Lipford-Dutch/cairn), [techat](https://github.com/Lipford-Dutch/techat) and [OnQ](https://github.com/Lipford-Dutch/onq). Early and in active development; no tagged releases yet.
+
 **Prompt library:** the public prompt collection at [willyd61/awesome-chatgpt-prompts](https://github.com/willyd61/awesome-chatgpt-prompts) (upstream [prompts.chat](https://prompts.chat)), deployed as the local prompts-chat app documented in the [private AI guide](https://willyd61.github.io/goc-private-ai/).
 
 **Wiki / field manuals:** the public knowledge base is the [GoC guide library](https://lipford-dutch.github.io/goc-guide-library/). Kickoff and governance notes also live in the [base template docs](https://lipford-dutch.github.io/GOC-Base-Repo-Template/) and its [wiki](https://github.com/Lipford-Dutch/GOC-Base-Repo-Template/wiki).
@@ -165,7 +167,7 @@ private beta · no public repo yet
 | **Field manuals** | [WTFManuals](https://github.com/Lipford-Dutch/wtfmanuals), the [guide library](https://lipford-dutch.github.io/goc-guide-library/) (our public wiki) and the base repo template. |
 | **Private AI** | Self-hosted uncensored AI stack and the [prompts library](https://github.com/willyd61/awesome-chatgpt-prompts); public guide at [goc-private-ai](https://willyd61.github.io/goc-private-ai/). |
 | **Interoperability** | Legacy integration (RIG) in private beta; [public overview](https://rig-project-overview.willyd61.chatgpt.site). |
-| **Contractor tech** | Keith's Contractor Takeoff and Ködade ADE lanes (see [@ContractorKeith](https://github.com/ContractorKeith)). |
+| **Agent tooling and self-hosted apps** | [Ködade ADE](https://kodade.com), four GoC apps ([datum](https://github.com/Lipford-Dutch/datum), [Cairn](https://github.com/Lipford-Dutch/cairn), [techat](https://github.com/Lipford-Dutch/techat), [OnQ](https://github.com/Lipford-Dutch/onq)), SlowBooks Pro and mutinybim contributions, and Keith's public-beta agent tools. |
 | **Brand** | Official kit: [goc-brand-kit](https://github.com/Lipford-Dutch/goc-brand-kit). |
 
 ```mermaid
@@ -190,11 +192,51 @@ flowchart LR
 <td width="50%" valign="top">
 <a href="https://github.com/ContractorKeith"><img src="https://github.com/ContractorKeith.png" width="64" align="left" alt="Keith Bloemendaal"></a>
 
-**[Keith Bloemendaal](https://github.com/ContractorKeith)** · [contractorkeith.com](http://contractorkeith.com)<br>
-<sub>37 years in the trades, now an agentic engineer. Building Ködade ADE (open source) and Contractor Takeoff.</sub>
+**[Keith Bloemendaal](https://github.com/ContractorKeith)** · [contractorkeith.com](https://contractorkeith.com)<br>
+<sub>37 years in the trades, now building Ködade ADE, self-hosted apps and agent tooling.</sub>
 </td>
 </tr>
 </table>
+
+
+## Agent tooling and self-hosted apps
+
+Keith spent 37 years in the trades and now builds full time with coding agents. He ships [Ködade](https://kodade.com), an open-source agentic development environment for macOS. With Will, he is building four self-hosted apps where agents work alongside people: datum, Cairn, techat and OnQ. He contributes upstream to SlowBooks Pro and mutinybim, and publishes a set of local-first agent tools, all in public beta.
+
+**[Ködade ADE](https://kodade.com)** — shipped, public, Apache-2.0. First release [v1.4.14](https://github.com/Kodade/kodade/releases/tag/v1.4.14) on 2026-08-06, through [v2.0.2](https://github.com/Kodade/kodade/releases/tag/v2.0.2) on 2026-08-21. v2.0.0 added tabbed navigation, agent personas, MCP connections, in-app CLI sign-in and local project knowledge. [kodade-cli](https://github.com/Kodade/kodade-cli) is public. macOS now; Windows is not available yet, Linux is planned. [docs](https://kodade.com/docs/) · [repo](https://github.com/Kodade/kodade) · [@ContractorKeith](https://github.com/ContractorKeith) · [contractorkeith.com](https://contractorkeith.com) · [X @contractorkeith](https://x.com/contractorkeith)
+
+**Four self-hosted apps**, built under GoC by Keith and Will. Early and in active development. Public repos opened 2026-11-28 to 2026-11-29; no tagged releases yet. Next is a first tagged release (dates TBD). Agents can connect to all four and they work together; later they may be self-hosted or offered as cloud/SaaS.
+
+| App | What it is | Status | Links |
+| --- | --- | --- | --- |
+| datum | Self-hosted open-source database: typed tables, linked records, views and formulas | In flight; 0.1.0 not yet released | [repo](https://github.com/Lipford-Dutch/datum) · [docs](https://datum.kodade.com/docs) |
+| Cairn | Small self-hosted project manager where coding agents are members too | In flight | [repo](https://github.com/Lipford-Dutch/cairn) · [docs](https://cairn.kodade.com/docs) |
+| techat | Small self-hosted team chat where coding agents are members too | Early | [repo](https://github.com/Lipford-Dutch/techat) |
+| OnQ | Self-hosted workflow automation: when this happens, do that | In flight | [repo](https://github.com/Lipford-Dutch/onq) · [docs](https://onq.kodade.com/docs) |
+
+**SlowBooks Pro** (contributor) — shipped. Free, source-available accounting maintained upstream by VonHoltenCodes; Keith contributes and maintains the Mac release. 117 PRs merged upstream from 2026-08-12 to 2026-11-24, including a signed Apple Silicon macOS release, construction work (cost codes, estimating, change orders, progress billing and retainage, job reports), cash-basis reporting, payroll fixes, online payment clearing accounts, collections and payment terms. He also published [slowbooks-cli](https://github.com/ContractorKeith/slowbooks-cli). [slowbookspro.com](https://www.slowbookspro.com) · [upstream](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026) · [merged PRs](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026/pulls?q=is%3Apr+is%3Amerged+author%3AContractorKeith)
+
+**mutinybim** (contributor) — in flight. Open-source building model engine from permitzip. One PR merged 2026-11-22 ([#108](https://github.com/permitzip/mutinybim/pull/108)). [mutinybim.com](https://mutinybim.com) · [repo](https://github.com/permitzip/mutinybim)
+
+**Agent tooling** — small local-first tools, public beta, all under [@ContractorKeith](https://github.com/ContractorKeith):
+
+| Tool | What it is |
+| --- | --- |
+| [agentpm](https://github.com/ContractorKeith/agentpm) | Local-first autonomous project execution with reviewed PRs and multi-backend agents |
+| [skillrail](https://github.com/ContractorKeith/skillrail) | Local-first skill and MCP registry for Claude Code and Codex |
+| [tmux-sidecar](https://github.com/ContractorKeith/tmux-sidecar) | Agent-aware sidecar for tmux |
+| [session-board](https://github.com/ContractorKeith/session-board) | Multi-project agent session organizer for a side terminal |
+| [agentcron](https://github.com/ContractorKeith/agentcron) | Local scheduler for recurring agent work |
+| [zigagent](https://github.com/ContractorKeith/zigagent) | A Zig supervisor for Codex |
+| [punch](https://github.com/ContractorKeith/punch) | A terminal punch list across every project |
+| [mdkb](https://github.com/ContractorKeith/mdkb) | Local-first Markdown knowledge base |
+| [hoist](https://github.com/ContractorKeith/hoist) | Lightweight self-hosted PaaS for one server |
+| [machine-monitor](https://github.com/ContractorKeith/machine-monitor) | Cross-platform TUI for CPU, GPU, memory, disks, network and power |
+| [homebase](https://github.com/ContractorKeith/homebase) | Local dashboard for machines, agent token usage and GitHub activity |
+| [mlx-worker](https://github.com/ContractorKeith/mlx-worker) | Run a local MLX model on one Mac and hand it coding tasks from another |
+| [skills](https://github.com/ContractorKeith/skills) | Engineering skills for agent CLIs |
+
+**Build playbook** — planned. Nothing public yet.
 
 ## 🧰 Stack
 
