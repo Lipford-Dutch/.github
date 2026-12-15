@@ -141,12 +141,12 @@ private beta · no public repo yet
 <!-- goc:feed:start -->
 | When | Repo | Signal |
 | --- | --- | --- |
-| 2026-12-07 | [goc-guide-library](https://github.com/Lipford-Dutch/goc-guide-library) | GoC step-by-step guide library. |
-| 2026-12-07 | [GOC-Base-Repo-Template](https://github.com/Lipford-Dutch/GOC-Base-Repo-Template) | Reusable Generals of Chaos repository kickoff template for docs, CI/CD, security, triage,  |
-| 2026-12-07 | [f5-staging-precheck](https://github.com/Lipford-Dutch/f5-staging-precheck) | check_multi 2.0 + bigip-precheck: parallel SSH and iControl REST audit framework for F5 BI |
-| 2026-12-06 | [datum](https://github.com/Lipford-Dutch/datum) | Self-hosted, open-source database: typed tables, linked records, views and formulas |
-| 2026-12-06 | [cairn](https://github.com/Lipford-Dutch/cairn) | Small self-hosted project manager where coding agents are members too |
-| 2026-12-06 | [ChatGOC-Batfish](https://github.com/Lipford-Dutch/ChatGOC-Batfish) | Push to default branch |
+| 2026-12-15 | [techat](https://github.com/Lipford-Dutch/techat) | Small self-hosted team chat where coding agents are members too |
+| 2026-12-15 | [citizen-karen-platform](https://github.com/Lipford-Dutch/citizen-karen-platform) | Consent-first civic complaint intake and tracking demo with plugin-driven agency simulatio |
+| 2026-12-14 | [goc-guide-library](https://github.com/Lipford-Dutch/goc-guide-library) | GoC step-by-step guide library. |
+| 2026-12-13 | [datum](https://github.com/Lipford-Dutch/datum) | Self-hosted, open-source database: typed tables, linked records, views and formulas |
+| 2026-12-13 | [rapport](https://github.com/Lipford-Dutch/rapport) | Open-source CRM for any business, shaped by industry packs |
+| 2026-12-13 | [cairn](https://github.com/Lipford-Dutch/cairn) | Small self-hosted project manager where coding agents are members too |
 <!-- goc:feed:end -->
 
 <p align="center">
