@@ -141,12 +141,12 @@ private beta · no public repo yet
 <!-- goc:feed:start -->
 | When | Repo | Signal |
 | --- | --- | --- |
-| 2026-12-15 | [techat](https://github.com/Lipford-Dutch/techat) | Small self-hosted team chat where coding agents are members too |
-| 2026-12-15 | [citizen-karen-platform](https://github.com/Lipford-Dutch/citizen-karen-platform) | Consent-first civic complaint intake and tracking demo with plugin-driven agency simulatio |
-| 2026-12-14 | [goc-guide-library](https://github.com/Lipford-Dutch/goc-guide-library) | GoC step-by-step guide library. |
-| 2026-12-13 | [datum](https://github.com/Lipford-Dutch/datum) | Self-hosted, open-source database: typed tables, linked records, views and formulas |
-| 2026-12-13 | [rapport](https://github.com/Lipford-Dutch/rapport) | Open-source CRM for any business, shaped by industry packs |
-| 2026-12-13 | [cairn](https://github.com/Lipford-Dutch/cairn) | Small self-hosted project manager where coding agents are members too |
+| 2026-12-21 | [techat](https://github.com/Lipford-Dutch/techat) | Small self-hosted team chat where coding agents are members too |
+| 2026-12-21 | [cairn](https://github.com/Lipford-Dutch/cairn) | Small self-hosted project manager where coding agents are members too |
+| 2026-12-21 | [rapport](https://github.com/Lipford-Dutch/rapport) | Open-source CRM for any business, shaped by industry packs |
+| 2026-12-21 | [onq](https://github.com/Lipford-Dutch/onq) | Self-hosted workflow automation: when this happens, do that |
+| 2026-12-21 | [penciled](https://github.com/Lipford-Dutch/penciled) | Self-hosted scheduling and booking in one binary |
+| 2026-12-21 | [datum](https://github.com/Lipford-Dutch/datum) | Self-hosted, open-source database: typed tables, linked records, views and formulas |
 <!-- goc:feed:end -->
 
 <p align="center">
