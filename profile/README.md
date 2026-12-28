@@ -141,12 +141,12 @@ private beta · no public repo yet
 <!-- goc:feed:start -->
 | When | Repo | Signal |
 | --- | --- | --- |
-| 2026-12-21 | [techat](https://github.com/Lipford-Dutch/techat) | Small self-hosted team chat where coding agents are members too |
-| 2026-12-21 | [cairn](https://github.com/Lipford-Dutch/cairn) | Small self-hosted project manager where coding agents are members too |
-| 2026-12-21 | [rapport](https://github.com/Lipford-Dutch/rapport) | Open-source CRM for any business, shaped by industry packs |
-| 2026-12-21 | [onq](https://github.com/Lipford-Dutch/onq) | Self-hosted workflow automation: when this happens, do that |
-| 2026-12-21 | [penciled](https://github.com/Lipford-Dutch/penciled) | Self-hosted scheduling and booking in one binary |
-| 2026-12-21 | [datum](https://github.com/Lipford-Dutch/datum) | Self-hosted, open-source database: typed tables, linked records, views and formulas |
+| 2026-12-25 | [christmas-at-830](https://github.com/Lipford-Dutch/christmas-at-830) | Christmas at 8:30 — a romantic comedy starring Will, Nicole and Oscar. Screenplay, Blender |
+| 2026-12-25 | [f5-staging-precheck](https://github.com/Lipford-Dutch/f5-staging-precheck) | check_multi 2.0 + bigip-precheck: parallel SSH and iControl REST audit framework for F5 BI |
+| 2026-12-25 | [pleasureislanddesign.com](https://github.com/Lipford-Dutch/pleasureislanddesign.com) | Pleasure Island Design LLC - public facing website and digital home  |
+| 2026-12-25 | [datum](https://github.com/Lipford-Dutch/datum) | Self-hosted, open-source database: typed tables, linked records, views and formulas |
+| 2026-12-25 | [penciled](https://github.com/Lipford-Dutch/penciled) | Self-hosted scheduling and booking in one binary |
+| 2026-12-25 | [rapport](https://github.com/Lipford-Dutch/rapport) | Open-source CRM for any business, shaped by industry packs |
 <!-- goc:feed:end -->
 
 <p align="center">
